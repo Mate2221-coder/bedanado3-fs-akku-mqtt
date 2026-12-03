@@ -1,0 +1,197 @@
+[
+ {
+  "ellenorzes": "indulas: SDC zarva, allapot OK",
+  "ok": true,
+  "reszlet": "OK"
+ },
+ {
+  "ellenorzes": "fs/akku/seg/0/meres ~10 Hz",
+  "ok": true,
+  "reszlet": "50 uzenet / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/seg/1/meres ~10 Hz",
+  "ok": true,
+  "reszlet": "50 uzenet / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/seg/2/meres ~10 Hz",
+  "ok": true,
+  "reszlet": "50 uzenet / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/seg/3/meres ~10 Hz",
+  "ok": true,
+  "reszlet": "50 uzenet / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/seg/4/meres ~10 Hz",
+  "ok": true,
+  "reszlet": "50 uzenet / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/pack ~10 Hz",
+  "ok": true,
+  "reszlet": "50 / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/osszegzes ~2 Hz",
+  "ok": true,
+  "reszlet": "10 / 5 s"
+ },
+ {
+  "ellenorzes": "fs/akku/dontes legalabb 1 Hz",
+  "ok": true,
+  "reszlet": "5 / 5 s"
+ },
+ {
+  "ellenorzes": "meres uzenet tartalma (28 fesz., 14 hom., seq, ts)",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "osszegzes: rendelkezesre allas, keses",
+  "ok": true,
+  "reszlet": "keses p99 = 3.66 ms"
+ },
+ {
+  "ellenorzes": "retained: uj feliratkozo azonnal megkapja a dontest es a szegmensallapotokat",
+  "ok": true,
+  "reszlet": "18 megtartott uzenet"
+ },
+ {
+  "ellenorzes": "GET / -> 200, HTML",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "GET /api/allapot: dontes, osszegzes, 5 szegmens online",
+  "ok": true,
+  "reszlet": "allapot=OK"
+ },
+ {
+  "ellenorzes": "szakadas: HIBA, SDC nyitva, ok: 'seg0 cella7 merohiba', <= 500 ms",
+  "ok": true,
+  "reszlet": "202 ms"
+ },
+ {
+  "ellenorzes": "szakadas: a szimulalt CCU lekapcsolt (hv=False, aram ~0)",
+  "ok": true,
+  "reszlet": "i = -0.0 A"
+ },
+ {
+  "ellenorzes": "nyugta aktiv hiba mellett elutasitva (HIBA marad)",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "szakadas: visszaallitas + nyugta (CLI) -> SDC zarva",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "befagyas: HIBA, SDC nyitva, ok: 'seg4 befagyott', <= 500 ms",
+  "ok": true,
+  "reszlet": "303 ms"
+ },
+ {
+  "ellenorzes": "befagyas: a szimulalt CCU lekapcsolt (hv=False, aram ~0)",
+  "ok": true,
+  "reszlet": "i = -0.3 A"
+ },
+ {
+  "ellenorzes": "befagyas: visszaallitas + nyugta (muszerfal POST /api/nyugta) -> SDC zarva",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "lefagyas: HIBA, SDC nyitva, ok: 'seg3 meresvesztes', <= 500 ms",
+  "ok": true,
+  "reszlet": "367 ms"
+ },
+ {
+  "ellenorzes": "lefagyas: a szimulalt CCU lekapcsolt (hv=False, aram ~0)",
+  "ok": true,
+  "reszlet": "i = 0.16 A"
+ },
+ {
+  "ellenorzes": "lefagyas: visszaallitas + nyugta (CLI) -> SDC zarva",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "kieses: HIBA, SDC nyitva, ok: 'seg1 offline', <= 500 ms",
+  "ok": true,
+  "reszlet": "6 ms"
+ },
+ {
+  "ellenorzes": "kieses: a szimulalt CCU lekapcsolt (hv=False, aram ~0)",
+  "ok": true,
+  "reszlet": "i = 0.0 A"
+ },
+ {
+  "ellenorzes": "LWT: a broker kikuldte az 'offline' allapotot",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "kieses: visszaallitas + nyugta (muszerfal POST /api/nyugta) -> SDC zarva",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "tulmelegedes: HIBA, SDC nyitva, ok: 'seg2 NTC2 (cella4) tulmelegedes', <= 1000 ms",
+  "ok": true,
+  "reszlet": "786 ms"
+ },
+ {
+  "ellenorzes": "tulmelegedes: a szimulalt CCU lekapcsolt (hv=False, aram ~0)",
+  "ok": true,
+  "reszlet": "i = 0.14 A"
+ },
+ {
+  "ellenorzes": "tulmelegedes: visszaallitas + nyugta (CLI) -> SDC zarva",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "50 C felett KORLATOZAS allapot, SDC zarva, korlat < 80 kW",
+  "ok": true,
+  "reszlet": "p_limit = 78.5 kW"
+ },
+ {
+  "ellenorzes": "a szimulalt CCU betartja a korlatot",
+  "ok": true,
+  "reszlet": "p = 28.7 kW, korlat = 53.8 kW"
+ },
+ {
+  "ellenorzes": "visszaallitas",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "ujrainditott szimulator utan nyugtaval ujra OK",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "a gyenge cella (seg2 cella17) gyanus listan",
+  "ok": true,
+  "reszlet": "['seg2 cella17']"
+ },
+ {
+  "ellenorzes": "nincs teves gyanus cella",
+  "ok": true,
+  "reszlet": ""
+ },
+ {
+  "ellenorzes": "esemenyek.csv tartalmazza a HIBA-esemenyeket",
+  "ok": true,
+  "reszlet": "24 sor"
+ },
+ {
+  "ellenorzes": "meres.csv 2 Hz-es naplo",
+  "ok": true,
+  "reszlet": ""
+ }
+]

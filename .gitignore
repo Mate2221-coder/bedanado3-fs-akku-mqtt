@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+naplo/
+eredmenyek/*/naplo/
+eredmenyek/*/*/naplo/
+*.log
+dokumentacio/*.pdf
+dokumentacio/*.docx
+~$*
+beadando2.txt
+Stilisztikaikovetelmeny.txt
+hazi_feladat_kezirat_sablon.docx
+temaajanlatok.pdf

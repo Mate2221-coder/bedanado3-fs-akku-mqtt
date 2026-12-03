@@ -1,0 +1,50 @@
+[
+  {
+    "korlatozas": true,
+    "seed": 1,
+    "sdc_nyitas_t_sim": null,
+    "teljesitette": true,
+    "energia_kWh": 6.973,
+    "naplo": "eredmenyek\\korlatozas\\korlatozassal_1\\naplo\\meres.csv"
+  },
+  {
+    "korlatozas": true,
+    "seed": 2,
+    "sdc_nyitas_t_sim": null,
+    "teljesitette": true,
+    "energia_kWh": 6.953,
+    "naplo": "eredmenyek\\korlatozas\\korlatozassal_2\\naplo\\meres.csv"
+  },
+  {
+    "korlatozas": true,
+    "seed": 3,
+    "sdc_nyitas_t_sim": null,
+    "teljesitette": true,
+    "energia_kWh": 7.01,
+    "naplo": "eredmenyek\\korlatozas\\korlatozassal_3\\naplo\\meres.csv"
+  },
+  {
+    "korlatozas": false,
+    "seed": 1,
+    "sdc_nyitas_t_sim": 1190.0,
+    "teljesitette": false,
+    "energia_kWh": 6.266,
+    "naplo": "eredmenyek\\korlatozas\\korlatozas_nelkul_1\\naplo\\meres.csv"
+  },
+  {
+    "korlatozas": false,
+    "seed": 2,
+    "sdc_nyitas_t_sim": 1164.0,
+    "teljesitette": false,
+    "energia_kWh": 6.144,
+    "naplo": "eredmenyek\\korlatozas\\korlatozas_nelkul_2\\naplo\\meres.csv"
+  },
+  {
+    "korlatozas": false,
+    "seed": 3,
+    "sdc_nyitas_t_sim": 1186.0,
+    "teljesitette": false,
+    "energia_kWh": 6.269,
+    "naplo": "eredmenyek\\korlatozas\\korlatozas_nelkul_3\\naplo\\meres.csv"
+  }
+]

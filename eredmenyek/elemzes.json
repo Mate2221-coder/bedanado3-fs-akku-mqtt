@@ -1,0 +1,396 @@
+{
+  "teves_riasztas": [
+    {
+      "delta_C": 1.0,
+      "N": 1,
+      "p_minta": 0.017864420562816674,
+      "mc_ora": 10,
+      "mc_riasztas": 6287,
+      "mc_per_ora": 628.7,
+      "elmeleti_per_ora": 631.6301894677736,
+      "plusz_keses_ms": 0.0
+    },
+    {
+      "delta_C": 1.0,
+      "N": 2,
+      "p_minta": 0.017864420562816674,
+      "mc_ora": 10,
+      "mc_riasztas": 136,
+      "mc_per_ora": 13.6,
+      "elmeleti_per_ora": 11.283707344823886,
+      "plusz_keses_ms": 100.0
+    },
+    {
+      "delta_C": 1.0,
+      "N": 3,
+      "p_minta": 0.017864420562816674,
+      "mc_ora": 10,
+      "mc_riasztas": 1,
+      "mc_per_ora": 0.1,
+      "elmeleti_per_ora": 0.20157689351567734,
+      "plusz_keses_ms": 200.0
+    },
+    {
+      "delta_C": 1.0,
+      "N": 4,
+      "p_minta": 0.017864420562816674,
+      "mc_ora": 10,
+      "mc_riasztas": 0,
+      "mc_per_ora": 0.0,
+      "elmeleti_per_ora": 0.003601054401510174,
+      "plusz_keses_ms": 300.0
+    },
+    {
+      "delta_C": 1.0,
+      "N": 5,
+      "p_minta": 0.017864420562816674,
+      "mc_ora": 10,
+      "mc_riasztas": 0,
+      "mc_per_ora": 0.0,
+      "elmeleti_per_ora": 6.433075029815984e-05,
+      "plusz_keses_ms": 400.0
+    },
+    {
+      "delta_C": 1.0,
+      "N": 6,
+      "p_minta": 0.017864420562816674,
+      "mc_ora": 10,
+      "mc_riasztas": 0,
+      "mc_per_ora": 0.0,
+      "elmeleti_per_ora": 1.1492315784478716e-06,
+      "plusz_keses_ms": 500.0
+    },
+    {
+      "delta_C": 0.5,
+      "N": 1,
+      "p_minta": 0.135666060946384,
+      "mc_ora": 10,
+      "mc_riasztas": 42301,
+      "mc_per_ora": 4230.1,
+      "elmeleti_per_ora": 4221.388110732337,
+      "plusz_keses_ms": 0.0
+    },
+    {
+      "delta_C": 0.5,
+      "N": 2,
+      "p_minta": 0.135666060946384,
+      "mc_ora": 10,
+      "mc_riasztas": 5863,
+      "mc_per_ora": 586.3,
+      "elmeleti_per_ora": 572.6990967089541,
+      "plusz_keses_ms": 100.0
+    },
+    {
+      "delta_C": 0.5,
+      "N": 3,
+      "p_minta": 0.135666060946384,
+      "mc_ora": 10,
+      "mc_riasztas": 767,
+      "mc_per_ora": 76.7,
+      "elmeleti_per_ora": 77.69583055805603,
+      "plusz_keses_ms": 200.0
+    },
+    {
+      "delta_C": 0.5,
+      "N": 4,
+      "p_minta": 0.135666060946384,
+      "mc_ora": 10,
+      "mc_riasztas": 116,
+      "mc_per_ora": 11.6,
+      "elmeleti_per_ora": 10.540687283769154,
+      "plusz_keses_ms": 300.0
+    },
+    {
+      "delta_C": 0.5,
+      "N": 5,
+      "p_minta": 0.135666060946384,
+      "mc_ora": 10,
+      "mc_riasztas": 18,
+      "mc_per_ora": 1.8,
+      "elmeleti_per_ora": 1.430013523456601,
+      "plusz_keses_ms": 400.0
+    },
+    {
+      "delta_C": 0.5,
+      "N": 6,
+      "p_minta": 0.135666060946384,
+      "mc_ora": 10,
+      "mc_riasztas": 1,
+      "mc_per_ora": 0.1,
+      "elmeleti_per_ora": 0.19400430182741654,
+      "plusz_keses_ms": 500.0
+    }
+  ],
+  "halozat": [
+    {
+      "timeout_ms": 300,
+      "veszteseg": 0.05,
+      "mc_ora": 10,
+      "mc_per_ora": 4.1,
+      "elmeleti_per_ora": 4.275000000000001
+    },
+    {
+      "timeout_ms": 300,
+      "veszteseg": 0.1,
+      "mc_ora": 10,
+      "mc_per_ora": 31.8,
+      "elmeleti_per_ora": 32.400000000000006
+    },
+    {
+      "timeout_ms": 300,
+      "veszteseg": 0.2,
+      "mc_ora": 10,
+      "mc_per_ora": 240.9,
+      "elmeleti_per_ora": 230.40000000000006
+    },
+    {
+      "timeout_ms": 300,
+      "veszteseg": 0.3,
+      "mc_ora": 10,
+      "mc_per_ora": 673.0,
+      "elmeleti_per_ora": 680.3999999999999
+    },
+    {
+      "timeout_ms": 300,
+      "veszteseg": 0.4,
+      "mc_ora": 10,
+      "mc_per_ora": 1447.8,
+      "elmeleti_per_ora": 1382.4000000000003
+    },
+    {
+      "timeout_ms": 450,
+      "veszteseg": 0.05,
+      "mc_ora": 10,
+      "mc_per_ora": 0.2,
+      "elmeleti_per_ora": 0.21375000000000005
+    },
+    {
+      "timeout_ms": 450,
+      "veszteseg": 0.1,
+      "mc_ora": 10,
+      "mc_per_ora": 3.4,
+      "elmeleti_per_ora": 3.2400000000000007
+    },
+    {
+      "timeout_ms": 450,
+      "veszteseg": 0.2,
+      "mc_ora": 10,
+      "mc_per_ora": 45.6,
+      "elmeleti_per_ora": 46.080000000000005
+    },
+    {
+      "timeout_ms": 450,
+      "veszteseg": 0.3,
+      "mc_ora": 10,
+      "mc_per_ora": 207.1,
+      "elmeleti_per_ora": 204.11999999999998
+    },
+    {
+      "timeout_ms": 450,
+      "veszteseg": 0.4,
+      "mc_ora": 10,
+      "mc_per_ora": 549.0,
+      "elmeleti_per_ora": 552.9600000000002
+    },
+    {
+      "timeout_ms": 500,
+      "veszteseg": 0.05,
+      "mc_ora": 10,
+      "mc_per_ora": 0.0,
+      "elmeleti_per_ora": 0.010687500000000003
+    },
+    {
+      "timeout_ms": 500,
+      "veszteseg": 0.1,
+      "mc_ora": 10,
+      "mc_per_ora": 0.2,
+      "elmeleti_per_ora": 0.32400000000000007
+    },
+    {
+      "timeout_ms": 500,
+      "veszteseg": 0.2,
+      "mc_ora": 10,
+      "mc_per_ora": 9.8,
+      "elmeleti_per_ora": 9.216000000000003
+    },
+    {
+      "timeout_ms": 500,
+      "veszteseg": 0.3,
+      "mc_ora": 10,
+      "mc_per_ora": 63.6,
+      "elmeleti_per_ora": 61.23599999999998
+    },
+    {
+      "timeout_ms": 500,
+      "veszteseg": 0.4,
+      "mc_ora": 10,
+      "mc_per_ora": 294.0,
+      "elmeleti_per_ora": 221.18400000000005
+    },
+    {
+      "timeout_ms": 550,
+      "veszteseg": 0.05,
+      "mc_ora": 10,
+      "mc_per_ora": 0.0,
+      "elmeleti_per_ora": 0.010687500000000003
+    },
+    {
+      "timeout_ms": 550,
+      "veszteseg": 0.1,
+      "mc_ora": 10,
+      "mc_per_ora": 0.4,
+      "elmeleti_per_ora": 0.32400000000000007
+    },
+    {
+      "timeout_ms": 550,
+      "veszteseg": 0.2,
+      "mc_ora": 10,
+      "mc_per_ora": 8.3,
+      "elmeleti_per_ora": 9.216000000000003
+    },
+    {
+      "timeout_ms": 550,
+      "veszteseg": 0.3,
+      "mc_ora": 10,
+      "mc_per_ora": 62.1,
+      "elmeleti_per_ora": 61.23599999999998
+    },
+    {
+      "timeout_ms": 550,
+      "veszteseg": 0.4,
+      "mc_ora": 10,
+      "mc_per_ora": 220.2,
+      "elmeleti_per_ora": 221.18400000000005
+    }
+  ],
+  "r_becsles": {
+    "futasok": [
+      {
+        "seed": 1,
+        "gyenge": "seg1 cella18",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 2,
+        "gyenge": "seg0 cella2",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 3,
+        "gyenge": "seg1 cella18",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 4,
+        "gyenge": "seg1 cella9",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 5,
+        "gyenge": "seg4 cella8",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 6,
+        "gyenge": "seg4 cella26",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 7,
+        "gyenge": "seg2 cella4",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 8,
+        "gyenge": "seg1 cella11",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 9,
+        "gyenge": "seg3 cella19",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 10,
+        "gyenge": "seg4 cella1",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 11,
+        "gyenge": "seg3 cella27",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 12,
+        "gyenge": "seg3 cella8",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 13,
+        "gyenge": "seg2 cella9",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 14,
+        "gyenge": "seg0 cella19",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 15,
+        "gyenge": "seg1 cella0",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 16,
+        "gyenge": "seg2 cella15",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 17,
+        "gyenge": "seg4 cella13",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 18,
+        "gyenge": "seg1 cella3",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 19,
+        "gyenge": "seg0 cella25",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      },
+      {
+        "seed": 20,
+        "gyenge": "seg1 cella8",
+        "eszlelve_s": 8.0,
+        "teves_jelzes": 0
+      }
+    ],
+    "rel_hiba_atlag": -0.004823082482384648,
+    "rel_hiba_szoras": 0.0008607385056078157,
+    "rel_hiba_abs_p99": 0.006950328485139958,
+    "cellak": 2780,
+    "eszlelt": 20,
+    "teves_jelzes_ossz": 0
+  }
+}

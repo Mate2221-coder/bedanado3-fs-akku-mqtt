@@ -1,0 +1,56 @@
+[
+  {
+    "p": 0.1,
+    "hossz_s": 600,
+    "mert_vesztes": 0.1003,
+    "leallas": 5,
+    "leallas_per_ora": 30.0,
+    "legalabb_m_egymas_utan": 5,
+    "elmeleti_leallas": 2.7,
+    "elmeleti_per_ora": 16.2,
+    "rendelkezesre_allas": [
+      0.9983,
+      0.9991,
+      0.9994,
+      0.9982,
+      0.9993
+    ],
+    "elmeleti_rendelkezesre_allas": 0.999
+  },
+  {
+    "p": 0.2,
+    "hossz_s": 600,
+    "mert_vesztes": 0.1993,
+    "leallas": 44,
+    "leallas_per_ora": 264.0,
+    "legalabb_m_egymas_utan": 44,
+    "elmeleti_leallas": 38.4,
+    "elmeleti_per_ora": 230.4,
+    "rendelkezesre_allas": [
+      0.9908,
+      0.9925,
+      0.9944,
+      0.992,
+      0.9888
+    ],
+    "elmeleti_rendelkezesre_allas": 0.992
+  },
+  {
+    "p": 0.3,
+    "hossz_s": 600,
+    "mert_vesztes": 0.3015,
+    "leallas": 167,
+    "leallas_per_ora": 1002.0,
+    "legalabb_m_egymas_utan": 178,
+    "elmeleti_leallas": 170.1,
+    "elmeleti_per_ora": 1020.6,
+    "rendelkezesre_allas": [
+      0.9733,
+      0.9745,
+      0.9744,
+      0.9685,
+      0.9698
+    ],
+    "elmeleti_rendelkezesre_allas": 0.973
+  }
+]

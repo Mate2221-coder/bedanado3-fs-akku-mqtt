@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<title>FS akku felügyelet</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; background: #f2f2f2; margin: 20px; color: #222; }
+  h1 { font-size: 22px; margin: 0 0 12px; }
+  .sor { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .doboz { background: #fff; border: 1px solid #ccc; border-radius: 6px; padding: 10px 14px; min-width: 130px; }
+  .doboz .c { font-size: 12px; color: #666; }
+  .doboz .e { font-size: 22px; font-weight: 600; }
+  #allapot.OK { background: #d8f0d8; } #allapot.KORLATOZAS { background: #fff0c0; }
+  #allapot.HIBA { background: #f8c8c8; } #allapot.VARAKOZAS { background: #ddd; }
+  table { border-collapse: collapse; background: #fff; margin-bottom: 12px; }
+  td, th { border: 1px solid #ddd; padding: 2px 4px; font-size: 11px; text-align: center; }
+  th { background: #eee; }
+  ul { margin: 4px 0; }
+  button { font-size: 14px; padding: 6px 14px; }
+</style>
+</head>
+<body>
+<h1>FS akkumulátor – cellaállapot-felügyelet</h1>
+<div class="sor">
+  <div class="doboz" id="allapot"><div class="c">Állapot</div><div class="e" id="allapot-e">–</div></div>
+  <div class="doboz"><div class="c">SDC</div><div class="e" id="sdc">–</div></div>
+  <div class="doboz"><div class="c">Megengedett teljesítmény</div><div class="e" id="plim">–</div></div>
+  <div class="doboz"><div class="c">SOC (becsült)</div><div class="e" id="soc">–</div></div>
+  <div class="doboz"><div class="c">Áram / packfeszültség</div><div class="e" id="iu">–</div></div>
+  <div class="doboz"><div class="c">Cellafesz. min / max</div><div class="e" id="umm">–</div></div>
+  <div class="doboz"><div class="c">Max. hőmérséklet</div><div class="e" id="tmax">–</div></div>
+  <div class="doboz"><div class="c">Késés p50 / p99</div><div class="e" id="kes">–</div></div>
+</div>
+<div class="sor">
+  <div class="doboz" style="flex:1"><div class="c">Hibák (reteszelt)</div><ul id="okok"></ul>
+    <button onclick="nyugta()">Hiba nyugtázása</button></div>
+  <div class="doboz" style="flex:1"><div class="c">Figyelmeztetések</div><ul id="figy"></ul></div>
+</div>
+<h3>Cellafeszültségek [V]</h3>
+<table id="ucellak"></table>
+<h3>Hőmérsékletek [°C]</h3>
+<table id="tntc"></table>
+<h3>Szegmensek</h3>
+<table id="szeg"></table>
+<script>
+const SZEG = {{ szegmensek }}, TK = {{ t_korl }}, TM = {{ t_max }};
+
+function szin_u(u) {
+  if (u < 3.0 || u > 4.2) return "#f08080";
+  if (u < 3.3) return "#ffe08a";
+  return "hsl(" + Math.round(120 * (u - 3.3) / 0.9) + ",60%,85%)";
+}
+function szin_t(t) {
+  if (t > TM) return "#f08080";
+  if (t > TK) return "#ffe08a";
+  return "hsl(" + Math.round(200 - 200 * Math.max(0, t - 20) / (TK - 20)) + ",60%,88%)";
+}
+function racs(id, sorok, szin, tized) {
+  let h = "<tr><th></th>" + sorok[0].map((_, i) => "<th>" + i + "</th>").join("") + "</tr>";
+  sorok.forEach((s, n) => {
+    h += "<tr><th>seg" + n + "</th>" + s.map(x => "<td style='background:" + szin(x) + "'>" + x.toFixed(tized) + "</td>").join("") + "</tr>";
+  });
+  document.getElementById(id).innerHTML = h;
+}
+function lista(id, elemek) {
+  document.getElementById(id).innerHTML = elemek.length ? elemek.map(x => "<li>" + x + "</li>").join("") : "<li>nincs</li>";
+}
+async function frissit() {
+  const r = await fetch("/api/allapot");
+  const a = await r.json();
+  const d = a.dontes, o = a.osszegzes;
+  if (d) {
+    const el = document.getElementById("allapot");
+    el.className = "doboz " + d.allapot;
+    document.getElementById("allapot-e").textContent = d.allapot;
+    document.getElementById("sdc").textContent = d.sdc_zart ? "zárt" : "NYITVA";
+    document.getElementById("plim").textContent = d.p_limit_kW.toFixed(0) + " kW";
+    lista("okok", d.okok);
+    lista("figy", d.figyelmeztetesek);
+  }
+  if (o && o.u_min !== null) {
+    document.getElementById("soc").textContent = o.soc !== null ? (o.soc * 100).toFixed(1) + " %" : "–";
+    document.getElementById("iu").textContent = o.i_A.toFixed(0) + " A / " + o.u_pack_V.toFixed(0) + " V";
+    document.getElementById("umm").textContent = o.u_min.toFixed(3) + " / " + o.u_max.toFixed(3);
+    document.getElementById("tmax").textContent = o.t_max.toFixed(1) + " °C";
+    document.getElementById("kes").textContent = o.keses_ms.p50 + " / " + o.keses_ms.p99 + " ms";
+    if (o.u_cellak[0].length) racs("ucellak", o.u_cellak, szin_u, 3);
+    if (o.t_ntc[0].length) racs("tntc", o.t_ntc, szin_t, 1);
+    let h = "<tr><th></th><th>kapcsolat</th><th>rendelkezésre állás</th><th>csomagvesztés</th></tr>";
+    for (let n = 0; n < SZEG; n++) {
+      h += "<tr><th>seg" + n + "</th><td>" + (a.szegmensek[n] || "?") + "</td><td>" +
+        (o.rendelkezesre_allas[n] * 100).toFixed(2) + " %</td><td>" + (o.csomagvesztes[n] * 100).toFixed(2) + " %</td></tr>";
+    }
+    document.getElementById("szeg").innerHTML = h;
+  }
+}
+async function nyugta() { await fetch("/api/nyugta", {method: "POST"}); }
+setInterval(frissit, 500);
+frissit();
+</script>
+</body>
+</html>

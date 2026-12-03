@@ -1,0 +1,65 @@
+{
+  "befagyas": {
+    "ismetles": 30,
+    "eszlelve": 0,
+    "helyes_ok": 0,
+    "teves_leallas": 0,
+    "kovetelmeny_ms": 500,
+    "teljesult": 0,
+    "n": 0
+  },
+  "kieses": {
+    "ismetles": 30,
+    "eszlelve": 0,
+    "helyes_ok": 0,
+    "teves_leallas": 0,
+    "kovetelmeny_ms": 500,
+    "teljesult": 0,
+    "n": 0
+  },
+  "lefagyas": {
+    "ismetles": 30,
+    "eszlelve": 0,
+    "helyes_ok": 0,
+    "teves_leallas": 0,
+    "kovetelmeny_ms": 500,
+    "teljesult": 0,
+    "n": 0
+  },
+  "szakadas": {
+    "ismetles": 30,
+    "eszlelve": 30,
+    "helyes_ok": 0,
+    "teves_leallas": 0,
+    "kovetelmeny_ms": 500,
+    "teljesult": 30,
+    "n": 30,
+    "atlag": 2.2,
+    "szoras": 0.4,
+    "ci95": 0.1,
+    "min": 1.5,
+    "p50": 2.4,
+    "p95": 2.6,
+    "p99": 2.7,
+    "p999": 2.7,
+    "max": 2.7
+  },
+  "tulmelegedes": {
+    "ismetles": 30,
+    "eszlelve": 30,
+    "helyes_ok": 30,
+    "teves_leallas": 0,
+    "kovetelmeny_ms": 1000,
+    "teljesult": 30,
+    "n": 30,
+    "atlag": 302.8,
+    "szoras": 52.4,
+    "ci95": 18.7,
+    "min": 194.9,
+    "p50": 307.6,
+    "p95": 378.6,
+    "p99": 436.1,
+    "p999": 436.1,
+    "max": 436.1
+  }
+}
